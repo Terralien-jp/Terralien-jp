@@ -16,12 +16,12 @@
 
 | エージェント | 直近7日のトークン |
 | --- | ---: |
-| Claude Code | 168,228,031 |
-| Claude API | 1,368,825 |
-| Codex | 8,739,991 |
-| Antigravity | 45,262,703 |
+| Claude Code | 184,810,727 |
+| Claude API | 1,263,052 |
+| Codex | 8,816,233 |
+| Antigravity | 43,114,404 |
 
-<sub>このMacで取得できた記録の集計。新規入力・出力・キャッシュ書き込み。Claude APIはAgent SDKの記録分。集計時刻 2026-12-16 20:00 JST</sub>
+<sub>このMacで取得できた記録の集計。新規入力・出力・キャッシュ書き込み。Claude APIはAgent SDKの記録分。集計時刻 2026-12-17 20:00 JST</sub>
 
 <!-- AGENT-TOKENS:END -->
 
